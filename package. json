@@ -1,0 +1,7 @@
+{
+  "name": "bot-comex-ecatepec",
+  "version": "1.0.0",
+  "main": "bot-comex-server.js",
+  "scripts": { "start": "node bot-comex-server.js" },
+  "dependencies": { "express": "^4.18.2", "axios": "^1.6.0" }
+}
